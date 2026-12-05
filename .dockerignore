@@ -1,0 +1,13 @@
+node_modules
+dist
+build
+.git
+.aistudio
+bun.lock
+.env
+.env.*
+!.env.example
+*.log
+*.mov
+*.mp4
+
